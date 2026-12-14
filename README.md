@@ -1,6 +1,6 @@
 # Hi, I'm Smarika Koirala 👋
 
-### Computer Science Student | Software Engineer | AI & Full-Stack Developer
+### Computer Science Graduate | Software Engineer | AI & Full-Stack Developer
 
 🎓 Computer Science student at the University of North Texas 
 🚀 Passionate about AI systems, scalable software, cloud technologies, and full-stack development  
